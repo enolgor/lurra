@@ -352,6 +352,13 @@ audit), so it follows the same conventions you do.
 Ideas that aren't in the template yet: authentication (JWT and OIDC with chi), secrets in the repo
 with [sops](https://github.com/getsops/sops), and a devcontainer for VS Code and Codespaces.
 
+## Architecture
+
+![Architecture](architecture.drawio.svg)
+
+Edit it in draw.io (desktop, app.diagrams.net or the VS Code Draw.io Integration extension); the
+file is both the image and the editable diagram.
+
 ## License
 
 [MIT](LICENSE)
