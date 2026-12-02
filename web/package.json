@@ -6,7 +6,7 @@
 	"devEngines": {
 		"runtime": {
 			"name": "node",
-			"version": "^24.14.0",
+			"version": "^24.15.0",
 			"onFail": "error"
 		}
 	},
@@ -20,12 +20,12 @@
 		"format": "prettier --write .",
 		"i18n:compile": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide",
 		"i18n:check": "inlang check --project ./project.inlang",
-		"i18n:translate": "inlang machine translate --project ./project.inlang"
+		"i18n:translate": "inlang machine translate --provider demosjarco --project ./project.inlang"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@fontsource-variable/inter": "^5.3.0",
-		"@inlang/cli": "^3.4.0",
+		"@inlang/cli": "^3.8.0",
 		"@inlang/paraglide-js": "^3.2.1",
 		"@inlang/plugin-m-function-matcher": "^2.4.3",
 		"@inlang/plugin-message-format": "^4.6.0",
@@ -50,7 +50,7 @@
 		"prettier": "^3.8.3",
 		"prettier-plugin-svelte": "^4.1.0",
 		"prettier-plugin-tailwindcss": "^0.8.0",
-		"sv-router": "^0.19.0",
+		"sv-router": "^0.20.0",
 		"svelte": "^5.57.3",
 		"svelte-check": "^4.7.7",
 		"tailwindcss": "^4.3.0",
