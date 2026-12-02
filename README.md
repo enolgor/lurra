@@ -175,9 +175,13 @@ Every piece of text the user sees comes from `web/messages/{locale}.json` throug
 - **`make check-i18n`** is strict and part of `make ci`: a missing, empty or broken translation, or
   a message no code uses, fails it. To loosen it, change the `i18n:check` script in
   `web/package.json` (`--no-fail` only reports).
-- **`make translate`** machine-translates new messages from English into the other languages,
-  using your own provider (Google Translate, DeepL or OpenAI) through the inlang CLI's
-  environment variables. Review the result before committing.
+- **`make translate`** machine-translates new messages from English into the other languages.
+  Review the result before committing. It uses the free community translation service
+  (`--provider demosjarco` in the `i18n:translate` script in `web/package.json`): no key needed,
+  but it isn't run by inlang and may be unavailable at times. To use another provider, change
+  `--provider` there to `google`, `deepl`, `openai` or `gt`, and put its key in `web/.env.local`
+  (for example `INLANG_DEEPL_API_KEY=…`); the
+  [inlang CLI guide](https://inlang.com/m/2qj2w8pu/app-inlang-cli/byok) lists each provider's key.
 
 ### Building and deploying
 

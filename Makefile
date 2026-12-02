@@ -63,7 +63,7 @@ NODE_VERSION    := $(shell sed -n '/"runtime"/,/}/s/.*"version": "[^0-9]*\([0-9]
 # it run the find; find (not git ls-files) also sees files that aren't committed yet.
 GO_FILES         = $(shell find . \( -path ./web/node_modules -o -path ./.git \) -prune -o -name '*.go' -print)
 # Not in tools.mod: its YAML dependency conflicts with another tool's. `go run pkg@version` builds
-# it with its own go.mod; Renovate updates the version through the comment (renovate.json).
+# it with its own go.mod; Renovate updates the version through the comment (.github/renovate.json).
 # renovate: datasource=go depName=github.com/rhysd/actionlint
 ACTIONLINT_VERSION := v1.7.12
 
@@ -144,7 +144,7 @@ check-i18n: ## Translation checks: missing, empty or broken translations, unused
 	[ $$status -eq 0 ] || exit $$status; \
 	! echo "$$out" | grep -qE 'incomplete|not checked' || { echo "check-i18n: a check could not run, see above"; exit 1; }
 
-translate: ## Machine-translate messages from en into the other locales (your own provider)
+translate: ## Machine-translate messages from en into the other locales (free community service by default)
 	@npm --prefix $(WEB_DIR) run i18n:translate --silent
 
 _openapi: # Generate the OpenAPI spec
