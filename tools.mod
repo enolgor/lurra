@@ -17,8 +17,8 @@ require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/go-chi/httplog/v3 v3.5.0
 	github.com/joho/godotenv v1.5.1
-	github.com/ncruces/go-sqlite3 v0.38.0
-	github.com/pressly/goose/v3 v3.30.1
+	github.com/ncruces/go-sqlite3 v0.38.1
+	github.com/pressly/goose/v3 v3.30.2
 )
 
 require (
@@ -232,7 +232,6 @@ require (
 	github.com/sashamelentyev/interfacebloat v1.1.0 // indirect
 	github.com/sashamelentyev/usestdlibvars v1.29.0 // indirect
 	github.com/securego/gosec/v2 v2.29.0 // indirect
-	github.com/sethvargo/go-retry v0.5.0 // indirect
 	github.com/sirupsen/logrus v1.10.2 // indirect
 	github.com/sivchari/containedctx v1.0.3 // indirect
 	github.com/sonatard/noctx v0.5.1 // indirect
