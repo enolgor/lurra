@@ -1,13 +1,13 @@
 module github.com/enolgor/lurra
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/go-chi/httplog/v3 v3.5.0
 	github.com/joho/godotenv v1.5.1
-	github.com/ncruces/go-sqlite3 v0.38.1
+	github.com/ncruces/go-sqlite3 v0.38.2
 	github.com/pressly/goose/v3 v3.30.2
 )
 
